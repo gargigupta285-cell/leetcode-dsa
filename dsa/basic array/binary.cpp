@@ -10,7 +10,7 @@ int target = 40;
 int low = 0, high = n - 1;
 
 while(low <= high) {
-    
+    //we can use mid=(low+high)/2 but it can cause int overflow i.e out of range so we use mid= low+(high-low)/2
     int mid= low+(high-low)/2;
     if(arr[mid]==target){
         cout <<"element found at index: " << mid;
