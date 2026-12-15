@@ -11,7 +11,7 @@ void f(int i,int arr[],int n){
 int main(){
     int n;
     cin>>n;
-    int arr[n];
+    int arr[n];7
 
     for(int i=0;i<n;i++){
         cin>>arr[i];
