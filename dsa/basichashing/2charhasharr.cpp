@@ -18,7 +18,7 @@ int q;
 cout<<"Enter total queries: ";;
 cin>>q;
 while(q--){
-    int c;
+    char c;
     cout<<"Enter character to be searched: ";
     cin>>c;
 
