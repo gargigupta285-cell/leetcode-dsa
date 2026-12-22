@@ -8,7 +8,7 @@ int main(){
     cin>>n;
     int arr[n];
     for (int i=0;i<n;i++){
-        cout<<"enter ip arr of no";
+        cout<<"enter ip arr of no ";
         cin>>arr[i];
     }
 
